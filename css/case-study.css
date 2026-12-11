@@ -2,6 +2,14 @@
    Per-project theme: add a theme class to <body> (e.g. theme-power-hour)
    and define it below. It colors the nav, page, ending CTA and footer. */
 
+.theme-fifa {
+    --accent: #1fe58b;
+    --accent-ink: #022018;
+    --cs-bg: #03231c;
+    --cs-bg-2: #053a2e;
+    --footer-bg: #021611;
+}
+
 .theme-pierce-cote {
     --accent: #58b5d9;
     --accent-ink: #06121a;
@@ -314,4 +322,64 @@ body.case-study {
 @media (max-width: 600px) {
     .reel-grid { grid-template-columns: 1fr; }
     .cs-video { padding-bottom: 64px; }
+}
+
+/* Vertical social-ad frame: generic feed-style interface drawn over a 9:16 video.
+   The video keeps its top and bottom clear on purpose, so the UI sits in that space. */
+.reel-wrap { max-width: 360px; margin: 0 auto; }
+.reel {
+    position: relative;
+    aspect-ratio: 9 / 16;
+    border-radius: 28px;
+    overflow: hidden;
+    background: #000;
+    cursor: pointer;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px var(--cs-line);
+}
+.reel video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.reel__ui { position: absolute; inset: 0; color: #fff; pointer-events: none; transition: opacity 0.3s ease; font-size: 13px; line-height: 1.35; }
+.reel--bare .reel__ui { opacity: 0; }
+.reel__ui::before, .reel__ui::after { content: ""; position: absolute; left: 0; right: 0; pointer-events: none; }
+.reel__ui::before { top: 0; height: 15%; background: linear-gradient(rgba(0,0,0,0.42), rgba(0,0,0,0)); }
+.reel__ui::after { bottom: 0; height: 40%; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.58)); }
+.reel__top, .reel__rail, .reel__bottom { position: absolute; z-index: 1; }
+.reel__top { top: 18px; left: 16px; right: 16px; display: flex; justify-content: space-between; align-items: center; }
+.reel__title { text-shadow: 0 1px 4px rgba(0,0,0,0.5); font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.reel__ui svg { filter: drop-shadow(0 1px 3px rgba(0,0,0,0.55)); }
+.reel svg { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block; }
+.reel__rail { right: 12px; bottom: 74px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.reel__bottom { left: 16px; right: 64px; bottom: 18px; }
+.reel__user { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.reel__avatar {
+    width: 32px; height: 32px; border-radius: 50%;
+    background: #04d374; color: #003f34; font-weight: 800; font-size: 12px;
+    display: grid; place-items: center; border: 2px solid #fff; flex: none;
+}
+.reel__user b { font-weight: 700; }
+.reel__follow { font-style: normal; font-weight: 600; font-size: 12px; padding: 3px 10px; border: 1px solid rgba(255,255,255,0.8); border-radius: 6px; }
+.reel__caption { margin-bottom: 4px; }
+.reel__spons { font-size: 12px; opacity: 0.8; }
+.reel__playicon {
+    position: absolute; inset: 0; display: grid; place-items: center;
+    opacity: 0; transition: opacity 0.2s ease; pointer-events: none; z-index: 2;
+}
+.reel__playicon span {
+    width: 72px; height: 72px; border-radius: 50%; background: rgba(0,0,0,0.5);
+    display: grid; place-items: center;
+}
+.reel__playicon svg { width: 30px; height: 30px; fill: #fff; stroke: none; margin-left: 4px; }
+.reel--paused .reel__playicon { opacity: 1; }
+.reel-toggle {
+    display: block; margin: 18px auto 0; padding: 8px 18px; border-radius: 50px;
+    background: transparent; color: var(--cs-text); font: inherit; font-weight: 600; font-size: 0.9rem;
+    box-shadow: inset 0 0 0 2px var(--cs-line); border: 0; cursor: pointer; transition: var(--transition);
+}
+.reel-toggle:hover { color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+.reel-note { text-align: center; margin-top: 12px; color: var(--cs-muted); font-size: 0.85rem; }
+
+.beats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.beats-grid .cs-figure img { aspect-ratio: 9 / 16; object-fit: cover; }
+
+@media (max-width: 900px) {
+    .beats-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
 }

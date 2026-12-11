@@ -25,3 +25,40 @@ if ('IntersectionObserver' in window) {
 } else {
     items.forEach(el => el.classList.add('is-visible'));
 }
+
+// Vertical social-ad frame (e.g. FIFA page): click to play/pause, pause off-screen,
+// and a button that hides the mock interface to show the full-bleed video.
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('[data-reel]').forEach(wrap => {
+    const frame = wrap.querySelector('.reel');
+    const video = wrap.querySelector('video');
+    const toggle = wrap.querySelector('[data-reel-toggle]');
+    let userPaused = reduceMotion;
+
+    const sync = () => frame.classList.toggle('reel--paused', video.paused);
+    video.addEventListener('play', sync);
+    video.addEventListener('pause', sync);
+    sync();
+
+    frame.addEventListener('click', () => {
+        if (video.paused) { userPaused = false; video.play().catch(() => {}); }
+        else { userPaused = true; video.pause(); }
+    });
+
+    if ('IntersectionObserver' in window) {
+        new IntersectionObserver(([e]) => {
+            if (e.isIntersecting) { if (!userPaused) video.play().catch(() => {}); }
+            else video.pause();
+        }, { threshold: 0.4 }).observe(frame);
+    } else if (!userPaused) {
+        video.play().catch(() => {});
+    }
+
+    if (toggle) {
+        toggle.addEventListener('click', () => {
+            const bare = frame.classList.toggle('reel--bare');
+            toggle.setAttribute('aria-pressed', String(bare));
+            toggle.textContent = bare ? 'Show interface' : 'Hide interface';
+        });
+    }
+});
