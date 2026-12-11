@@ -2,6 +2,14 @@
    Per-project theme: add a theme class to <body> (e.g. theme-power-hour)
    and define it below. It colors the nav, page, ending CTA and footer. */
 
+.theme-tufts {
+    --accent: #5db4ff;
+    --accent-ink: #041428;
+    --cs-bg: #051526;
+    --cs-bg-2: #0a2540;
+    --footer-bg: #030d18;
+}
+
 .theme-sbli {
     --accent: #8fa9f5;
     --accent-ink: #0a1230;
@@ -401,3 +409,11 @@ body.case-study {
 .reel-label span { color: var(--cs-muted); }
 .build-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 @media (max-width: 600px) { .build-grid { grid-template-columns: 1fr; gap: 12px; } }
+
+/* Tufts: postcard pair and narrow figure */
+.pair-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.pair-grid .cs-figure img { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
+.cs-figure--narrow { max-width: 440px; margin: 0 auto; }
+.cs-figure--narrow img { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
+.cs-section + .cs-section .cs-split { margin-top: 0; }
+@media (max-width: 600px) { .pair-grid { grid-template-columns: 1fr; gap: 12px; } }
