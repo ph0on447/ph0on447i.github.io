@@ -6,6 +6,7 @@
     <meta name="description" content="Professional portfolio website for Ian Corrigan showcasing my projects and skills">
     <title>Ian Corrigan | Design Portfolio</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/home.css">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,7 +15,7 @@
     <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js" defer></script>
 </head>
 
-<body>
+<body class="home">
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
@@ -49,199 +50,137 @@
         </div>
     </section>
 
+    <div class="intro">
+        <div class="container">
+            <p class="reveal">Graphic designer and art director with 13 years of agency work. <span>Print, digital and motion.</span></p>
+        </div>
+    </div>
     <!-- Projects Section -->
     <section id="projects" class="projects">
         <div class="container">
-            <h2>Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <video width="100%" height="100%" autoplay muted loop style="object-fit: cover;">
-                            <source src="assets/images/ProjThumb-PCSizzle.webm" type="video/webm">
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
-                    <h3>Pierce-Cot&eacute; Advertising Sizzle Reel</h3>
-                    <p>I produced this 60-second sizzle reel in Adobe After Effects to showcase the agency's capabilities to both current and prospective clients.</p>
-                    <div class="project-tags">
-                        <span class="tag">After Effects</span>
-                        <span class="tag">InDesign</span>
-                        <span class="tag">Photoshop</span>
-                    </div>
-                    <a href="projects/pierce-cote-sizzle-reel.html" class="btn btn-secondary">View Project</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <video width="100%" height="100%" autoplay muted loop style="object-fit: cover;">
-                            <source src="assets/images/ProjThumb-FIFA.webm" type="video/webm">
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
-                    <h3>FIFA World Cup 2026 Infographics</h3>
-                    <p>I designed and animated an infographic to visualize the economic impact the FIFA World Cup games will have on New England.</p>
-                    <div class="project-tags">
-                        <span class="tag">After Effects</span>
-                        <span class="tag">Illustrator</span>
-                        <span class="tag">InDesign</span>
-                    </div>
-                    <a href="projects/fifa-world-cup-2026.html" class="btn btn-secondary">View Project</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/images/ProjThumb-PH360.jpg" width="100%" height="100%"></div>
-                    <h3>Power Hour 360 Gym Ad Campaign</h3>
-                    <p>I created a comprehensive ad campaign for Power Hour 360 Gym, including television displays, social media graphics, an HTML email, and print materials.</p>
-                    <div class="project-tags">
-                        <span class="tag">Dreamweaver</span>
-                        <span class="tag">Illustrator</span>
-                        <span class="tag">InDesign</span>
-                        <span class="tag">Photoshop</span>
-                    </div>
-                    <a href="projects/power-hour-360.html" class="btn btn-secondary">View Project</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/images/ProjThumb-Tufts.jpg" width="100%" height="100%"></div>
-                    <h3>Tufts Medicine Radiology Recruiting Campaign</h3>
-                    <p>Tufts Medicine was having a hard time finding qualified candidated for their radiology department, and asked us to create a multi-channel recruitment campaign including social media, email, and print materials.</p>
-                    <div class="project-tags">
-                        <span class="tag">Illustrator</span>
-                        <span class="tag">InDesign</span>
-                        <span class="tag">Photoshop</span>
-                    </div>
-                    <a href="projects/tufts-medicine-radiology.html" class="btn btn-secondary">View Project</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/images/ProjThumb-WIIF.jpg" width="100%" height="100%"></div>
-                    <h3>Town of Sandwich Water Infrastructure Fund Video &amp; Collateral</h3>
-                    <p>We assisted the Town of Sandwich, Massachusetts in an effort to pass a water infrastructure bill. We produced a video explaining the fund, along with a series of both animated and static social media ads, and a comprehensive branded PowerPoint template.</p>
-                    <div class="project-tags">
-                        <span class="tag">After Effects</span>
-                        <span class="tag">Illustrator</span>
-                        <span class="tag">InDesign</span>
-                        <span class="tag">Photoshop</span>
-                    </div>
-                    <a href="projects/town-of-sandwich-wiif.html" class="btn btn-secondary">View Project</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <video width="100%" height="100%" autoplay muted loop style="object-fit: cover;">
-                            <source src="assets/images/ProjThumb-SBLI.webm" type="video/webm">
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
-                    <h3>SBLI Boston Subway Triptych Ad</h3>
-                    <p>SBLI wanted to create a visually striking animated triptych ad for their Boston subway campaign that would capture attention and convey their message effectively.</p>
-                    <div class="project-tags">
-                        <span class="tag">After Effects</span>
-                        <span class="tag">Illustrator</span>
-                        <span class="tag">InDesign</span>
-                        <span class="tag">Photoshop</span>
-                    </div>
-                    <a href="projects/sbli-subway-triptych.html" class="btn btn-secondary">View Project</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/images/ProjThumb-Healthcare.jpg" width="100%" height="100%"></div>
-                    <h3>Healthcare Recruitment &amp; Benefits Publications</h3>
-                    <p>Print publications for health systems that help clinicians and employees understand their benefits and see why a place is worth working: a pocket folder with die-cut stacking inserts for Baystate Health and a full benefits guide for Dartmouth-Hitchcock.</p>
-                    <div class="project-tags">
-                        <span class="tag">Illustrator</span>
-                        <span class="tag">InDesign</span>
-                        <span class="tag">Photoshop</span>
-                    </div>
-                    <a href="projects/healthcare-publications.html" class="btn btn-secondary">View Project</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/images/ProjThumb-90sMagic.jpg" width="100%" height="100%"></div>
-                    <h3>90s Magic Game Website</h3>
-                    <p>The website for a card shop game I'm building solo, designed and built from scratch: custom Lottie animations, a scroll-driven fan of random cards, draggable 3D booster packs, a full deckbuilder, a daily pack-opening game and live Spotify integration.</p>
-                    <div class="project-tags">
-                        <span class="tag">Figma</span>
-                        <span class="tag">After Effects</span>
-                        <span class="tag">Blender</span>
-                        <span class="tag">HTML/CSS/JS</span>
-                    </div>
-                    <a href="projects/90s-magic-website.html" class="btn btn-secondary">View Project</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/images/ProjThumb-PCBranded.jpg" width="100%" height="100%"></div>
-                    <h3>Pierce-Cot&eacute; Advertising Branded Material</h3>
-                    <p>I branded the agency's marketing materials to maintain a consistent visual identity across all their deliverables, including a PowerPoint template, letter template, creative brief/proposal template, job tracker fillable form, brand guidelines, and Facebook identity.</p>
-                    <div class="project-tags">
-                        <span class="tag">Dreamweaver</span>
-                        <span class="tag">Illustrator</span>
-                        <span class="tag">InDesign</span>
-                        <span class="tag">Photoshop</span>
-                        <span class="tag">PowerPoint</span>
-                        <span class="tag">Word</span>
-                    </div>
-                    <a href="projects/pierce-cote-branded-material.html" class="btn btn-secondary">View Project</a>
-                </div>
+            <h2>Selected work</h2>
+            <div class="work-grid">
+                <article class="work reveal ">
+                    <a href="projects/pierce-cote-sizzle-reel.html">
+                        <div class="work__media"><video width="100%" height="100%" autoplay muted loop playsinline><source src="assets/images/ProjThumb-PCSizzle.webm" type="video/webm"></video><span class="work__badge">Motion</span></div>
+                        <div>
+                            <p class="work__label">Motion &middot; Video</p>
+                            <h3>Pierce-Cot&eacute; Advertising Sizzle Reel</h3>
+                            <p class="work__desc">A 60-second sizzle reel showing the agency's capabilities to current and prospective clients.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="work reveal ">
+                    <a href="projects/fifa-world-cup-2026.html">
+                        <div class="work__media"><video width="100%" height="100%" autoplay muted loop playsinline><source src="assets/images/ProjThumb-FIFA.webm" type="video/webm"></video><span class="work__badge">Motion</span></div>
+                        <div>
+                            <p class="work__label">Motion &middot; Infographic</p>
+                            <h3>FIFA World Cup 2026 Infographics</h3>
+                            <p class="work__desc">An animated infographic on the economic impact the World Cup will have on New England.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="work reveal ">
+                    <a href="projects/sbli-subway-triptych.html">
+                        <div class="work__media"><video width="100%" height="100%" autoplay muted loop playsinline><source src="assets/images/ProjThumb-SBLI.webm" type="video/webm"></video><span class="work__badge">Motion</span></div>
+                        <div>
+                            <p class="work__label">Motion &middot; Out-of-home</p>
+                            <h3>SBLI Boston Subway Triptych Ad</h3>
+                            <p class="work__desc">An animated triptych ad for Boston subway stations.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="work reveal ">
+                    <a href="projects/power-hour-360.html">
+                        <div class="work__media"><img src="assets/images/ProjThumb-PH360.jpg" width="1200" height="857" alt="" loading="lazy"></div>
+                        <div>
+                            <p class="work__label">Campaign &middot; Social &middot; Print &middot; Email</p>
+                            <h3>Power Hour 360 Gym Ad Campaign</h3>
+                            <p class="work__desc">A gym ad campaign across TV displays, social media, HTML email and print.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="work reveal ">
+                    <a href="projects/tufts-medicine-radiology.html">
+                        <div class="work__media"><img src="assets/images/ProjThumb-Tufts.jpg" width="1200" height="857" alt="" loading="lazy"></div>
+                        <div>
+                            <p class="work__label">Campaign &middot; Print &middot; Email</p>
+                            <h3>Tufts Medicine Radiology Recruiting Campaign</h3>
+                            <p class="work__desc">A multi-channel recruitment campaign for the radiology department.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="work reveal ">
+                    <a href="projects/town-of-sandwich-wiif.html">
+                        <div class="work__media"><img src="assets/images/ProjThumb-WIIF.jpg" width="1200" height="857" alt="" loading="lazy"></div>
+                        <div>
+                            <p class="work__label">Video &middot; Social &middot; Presentation</p>
+                            <h3>Town of Sandwich Water Infrastructure Fund Video &amp; Collateral</h3>
+                            <p class="work__desc">A video, social ads and a PowerPoint template for the town&rsquo;s water infrastructure bill.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="work reveal ">
+                    <a href="projects/healthcare-publications.html">
+                        <div class="work__media"><img src="assets/images/ProjThumb-Healthcare.jpg" width="1200" height="857" alt="" loading="lazy"></div>
+                        <div>
+                            <p class="work__label">Print &middot; Publication</p>
+                            <h3>Healthcare Recruitment &amp; Benefits Publications</h3>
+                            <p class="work__desc">Benefits and recruitment publications for Baystate Health and Dartmouth-Hitchcock.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="work reveal ">
+                    <a href="projects/pierce-cote-branded-material.html">
+                        <div class="work__media"><img src="assets/images/ProjThumb-PCBranded.jpg" width="1200" height="857" alt="" loading="lazy"></div>
+                        <div>
+                            <p class="work__label">Branding &middot; Templates</p>
+                            <h3>Pierce-Cot&eacute; Advertising Branded Material</h3>
+                            <p class="work__desc">Templates and guidelines that kept the agency&rsquo;s materials consistent.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="work reveal work--feature">
+                    <a href="projects/90s-magic-website.html">
+                        <div class="work__media"><img src="assets/images/ProjThumb-90sMagic.jpg" width="1200" height="857" alt="" loading="lazy"></div>
+                        <div>
+                            <p class="work__label">Personal project &middot; Web &middot; Animation &middot; 3D</p>
+                            <h3>90s Magic Game Website</h3>
+                            <p class="work__desc">The website for a card shop game I&rsquo;m building solo, with custom Lottie animations, draggable 3D booster packs, a full deckbuilder and a daily pack-opening game.</p>
+                            <span class="work__more">View project</span>
+                        </div>
+                    </a>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills colorshift">
+    <!-- What I do -->
+    <section id="skills" class="skills skills--home">
         <div class="container">
-            <h2>Skills & Technologies</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Skills</h3>
-                    <ul>
-                        <li>Print Design</li>
-                        <li>Web Design</li>
-                        <li>Motion Design</li>
-                        <li>Video Production</li>
-                        <li>Branding & Identity</li>
-                        <li>HTML5 & CSS3</li>
-                        <li>Responsive Design</li>
-                        <li>Large Format Printing</li>
-                        <li>Project Management</li>
-                        <li>File Management</li>
-                        <li>Client Communication</li>
-                        <li>Team Collaboration</li>
-                        <li>Vendor/Printer Management</li>
-                        <li>Creative Problem Solving</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Software</h3>
-                    <ul>
-                        <li>Adobe Photoshop</li>
-                        <li>Adobe Illustrator</li>
-                        <li>Adobe InDesign</li>
-                        <li>Adobe After Effects</li>
-                        <li>Adobe Premiere Pro</li>
-                        <li>Adobe Dreamweaver</li>
-                        <li>Visual Studio Code</li>
-                        <li>Figma</li>
-                        <li>Affinity</li>
-                        <li>Canva</li>
-                        <li>Microsoft Office</li>
-                        <li>Blender</li>
-                        <li>FTP Clients</li>
-                        <li>Mac or PC</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Web Services</h3>
-                    <ul>
-                        <li>WordPress</li>
-                        <li>Squarespace</li>
-                        <li>Constant Contact</li>
-                        <li>Mailchimp</li>
-                        <li>Dropbox</li>
-                        <li>Google Web Services</li>
-                        <li>Sharepoint</li>
-                        <li>Skype</li>
-                        <li>Slack</li>
-                        <li>Microsoft Teams</li>
-                        <li>Zoom</li>
-                        <li>AI Tools</li>
-                        <li>Workamajig</li>
-                        <li>Basecamp</li>
-                    </ul>
-                </div>
-            </div>
+            <h2>What I do</h2>
+            <p class="do-line reveal">I design brand identity, ad campaigns, social, video, HTML email and websites, and take them from first concept through production and printer-ready files.</p>
+            <ul class="tools reveal">
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>InDesign</li>
+                <li>After Effects</li>
+                <li>Premiere Pro</li>
+                <li>Figma</li>
+                <li>Dreamweaver</li>
+                <li>VS Code</li>
+                <li>Blender</li>
+                <li>Unity</li>
+                <li>Claude</li>
+            </ul>
         </div>
     </section>
 
@@ -253,12 +192,12 @@
                 <p>I'd love to hear from you. Let's connect!</p>
                 <div class="contact-info">
                     <div class="contact-item">
-                        <h3>Email</h3>
-                        <p><a href="mailto:iancorrigan@proton.me">iancorrigan@proton.me</a></p>
-                    </div>
-                    <div class="contact-item">
                         <h3>LinkedIn</h3>
                         <p><a href="https://www.linkedin.com/in/ian-corrigan/" target="_blank">linkedin.com/in/ian-corrigan</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>GitHub</h3>
+                        <p><a href="https://github.com/ph0on447" target="_blank">github.com/ph0on447</a></p>
                     </div>
                 </div>
                 <div class="cta__actions">
@@ -278,24 +217,6 @@
         </div>
     </footer>
 
-    <div class="lightbox-overlay hidden" aria-hidden="true">
-        <div class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Project gallery">
-            <button class="lightbox-close" aria-label="Close gallery">×</button>
-            <div class="lightbox-stage">
-                <button class="lightbox-nav lightbox-prev" aria-label="Previous image">‹</button>
-                <div class="lightbox-content">
-                    <img class="lightbox-image" src="" alt="Gallery image">
-                </div>
-                <button class="lightbox-nav lightbox-next" aria-label="Next image">›</button>
-            </div>
-            <div class="lightbox-thumbnails" aria-label="Gallery thumbnails"></div>
-            <div class="lightbox-copy">
-                <p class="lightbox-title"></p>
-                <p class="lightbox-caption"></p>
-            </div>
-        </div>
-    </div>
-
-    <script src="js/script.js"></script>
+    <script src="js/home.js"></script>
 </body>
 </html>

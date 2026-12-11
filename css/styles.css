@@ -499,8 +499,13 @@ body {
     gap: 48px;
     align-items: center;
 }
+.cta .cta__copy h2 {
+    font-size: clamp(2.75rem, 6vw, 4rem);
+    margin-bottom: 1.25rem;
+}
 .cta__copy > p {
-    font-size: 1.1rem;
+    font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+    line-height: 1.45;
     color: var(--text-medium);
     margin-bottom: 2rem;
     max-width: 32em;
