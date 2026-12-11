@@ -2,6 +2,14 @@
    Per-project theme: add a theme class to <body> (e.g. theme-power-hour)
    and define it below. It colors the nav, page, ending CTA and footer. */
 
+.theme-wiif {
+    --accent: #4cc3f0;
+    --accent-ink: #07103a;
+    --cs-bg: #0d1442;
+    --cs-bg-2: #151d5c;
+    --footer-bg: #090e2c;
+}
+
 .theme-tufts {
     --accent: #5db4ff;
     --accent-ink: #041428;
@@ -417,3 +425,30 @@ body.case-study {
 .cs-figure--narrow img { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
 .cs-section + .cs-section .cs-split { margin-top: 0; }
 @media (max-width: 600px) { .pair-grid { grid-template-columns: 1fr; gap: 12px; } }
+
+/* WIIF: 4:5 social videos, sound toggle, trio and slide grids */
+.reel-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; align-items: start; }
+.reel-wrap--45 { max-width: 460px; width: 100%; }
+.reel--45 { aspect-ratio: 4 / 5; border-radius: 12px; }
+.reel-sound {
+    display: block; margin: 14px auto 0; padding: 7px 16px; border-radius: 50px;
+    background: transparent; color: var(--cs-text); font: inherit; font-weight: 600; font-size: 0.85rem;
+    box-shadow: inset 0 0 0 2px var(--cs-line); border: 0; cursor: pointer; transition: var(--transition);
+}
+.reel-sound:hover, .reel-sound[aria-pressed="true"] { color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+.reel-pair .reel-label { margin-bottom: 14px; }
+.trio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.slide-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 24px; }
+.slide-grid .cs-figure img { box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); border-radius: 4px; }
+.cs-actions { margin-top: 48px; }
+.cs-actions .btn-outline { color: var(--cs-text); border-color: var(--cs-line); }
+.cs-actions .btn-outline:hover { color: var(--accent); border-color: var(--accent); background: transparent; }
+@media (max-width: 900px) {
+    .reel-pair { grid-template-columns: 1fr; gap: 56px; }
+    .reel-wrap--45 { margin: 0 auto; }
+    .trio-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+}
+@media (max-width: 600px) {
+    .trio-grid { grid-template-columns: 1fr; }
+    .slide-grid { grid-template-columns: 1fr; gap: 20px; }
+}

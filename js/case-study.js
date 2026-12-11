@@ -54,6 +54,15 @@ document.querySelectorAll('[data-reel]').forEach(wrap => {
         video.play().catch(() => {});
     }
 
+    const sound = wrap.querySelector('[data-reel-sound]');
+    if (sound) {
+        sound.addEventListener('click', () => {
+            video.muted = !video.muted;
+            sound.setAttribute('aria-pressed', String(!video.muted));
+            sound.textContent = video.muted ? 'Turn sound on' : 'Turn sound off';
+        });
+    }
+
     if (toggle) {
         toggle.addEventListener('click', () => {
             const bare = frame.classList.toggle('reel--bare');
