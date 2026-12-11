@@ -172,6 +172,7 @@ body {
     color: rgb(255, 255, 255);
     padding: 5% 0px 5% 0px;
     text-align: center;
+    background-color: var(--primary-color);
 }
 
 .hero .hero-content {
@@ -398,7 +399,7 @@ body {
     font-size: 2.5rem;
     margin-bottom: 3rem;
     text-align: center;
-    color: var(--text-dark);
+    color: #ffffff;
 }
 
 .skills-grid {
