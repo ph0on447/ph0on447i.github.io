@@ -470,3 +470,51 @@ body.case-study {
 .pub-grid .cs-figure img { box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); border-radius: 4px; }
 .cs-subhead { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cs-muted); margin: 0 0 6px; }
 @media (max-width: 600px) { .pub-grid { grid-template-columns: 1fr; gap: 12px; } }
+
+/* ===== 90s Magic website ===== */
+.theme-90s-magic {
+    --accent: #f5d43b;
+    --accent-ink: #101522;
+    --cs-bg: #101522;
+    --cs-bg-2: #171e33;
+    --footer-bg: #070c17;
+}
+.mg-shot { margin: 0; }
+.mg-shot img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5); }
+.mg-shot figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--cs-muted); }
+.mg-stack { display: grid; gap: 28px; }
+.mg-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.mg-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.mg-trio .mg-shot { position: relative; }
+.mg-step { display: inline-block; margin-bottom: 8px; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.mg-lottie-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 28px; }
+.mg-lottie { margin: 0; background: var(--footer-bg); border: 1px solid var(--cs-line); border-radius: 6px; padding: 16px 16px 14px; text-align: center; }
+.mg-lottie lottie-player { display: block; width: 100%; height: 360px; }
+.mg-lottie figcaption { margin-top: 6px; font-size: 0.9rem; color: var(--cs-muted); }
+.mg-swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border-radius: 6px; overflow: hidden; margin-bottom: 28px; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); }
+.mg-swatch { padding: 56px 14px 14px; font-size: 0.82rem; font-weight: 600; line-height: 1.3; }
+.mg-swatch small { display: block; font-weight: 400; opacity: 0.75; margin-top: 2px; letter-spacing: 0.04em; }
+.mg-type { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 40px; }
+.mg-type > div { background: var(--cs-bg-2); border: 1px solid var(--cs-line); border-radius: 6px; padding: 22px; }
+.mg-type b { display: block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cs-muted); font-weight: 500; margin-bottom: 10px; }
+.mg-type .t1 { font-family: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif; font-weight: 800; font-size: 2.6rem; line-height: 1; text-transform: uppercase; }
+.mg-type .t2 { font-family: 'Space Mono', ui-monospace, Menlo, monospace; font-size: 1rem; line-height: 1.4; }
+.mg-type .t3 { font-family: 'Press Start 2P', ui-monospace, Menlo, monospace; font-size: 0.8rem; line-height: 1.7; color: var(--accent); }
+.mg-note { margin-top: 32px; font-size: 0.85rem; color: var(--cs-muted); max-width: 52em; line-height: 1.55; }
+.mg-tour { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 24px; }
+.mg-tour h3 { font-size: 1.1rem; margin: 14px 0 6px; font-weight: 700; }
+.mg-tour p { color: #cfcfcf; line-height: 1.6; font-size: 0.98rem; }
+.mg-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+.mg-actions .btn-primary { background: var(--accent); color: var(--accent-ink); }
+.mg-actions .btn-primary:hover { background: #fff; color: var(--accent-ink); }
+.mg-actions .btn-outline { box-shadow: inset 0 0 0 2px var(--accent); color: var(--accent); background: transparent; }
+.mg-actions .btn-outline:hover { background: var(--accent); color: var(--accent-ink); }
+.cs-section .cs-split + .mg-shot, .cs-split + .mg-stack { margin-top: 56px; }
+@media (max-width: 900px) {
+    .mg-lottie-row, .mg-pair, .mg-tour, .mg-type { grid-template-columns: 1fr; }
+    .mg-trio { grid-template-columns: 1fr; }
+    .mg-swatches { grid-template-columns: repeat(2, 1fr); }
+    .mg-lottie lottie-player { height: 300px; }
+}
+.mg-tour .mg-img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5); }
+@media (max-width: 900px) { .mg-swatch:last-child { grid-column: 1 / -1; } }
