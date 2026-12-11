@@ -2,6 +2,14 @@
    Per-project theme: add a theme class to <body> (e.g. theme-power-hour)
    and define it below. It colors the nav, page, ending CTA and footer. */
 
+.theme-pierce-cote {
+    --accent: #58b5d9;
+    --accent-ink: #06121a;
+    --cs-bg: #060b10;
+    --cs-bg-2: #0c151c;
+    --footer-bg: #03070a;
+}
+
 .theme-power-hour {
     --accent: #ffe500;
     --accent-ink: #0a0a0a;
@@ -10,11 +18,8 @@
     --footer-bg: #000;
 }
 
+/* Colors (--accent, --cs-bg, ...) come from the page's theme class above. */
 body.case-study {
-    --accent: #ffe500;
-    --accent-ink: #0a0a0a;
-    --cs-bg: #0a0a0a;
-    --cs-bg-2: #141414;
     --cs-text: #f4f4f4;
     --cs-muted: #a8a8a8;
     --cs-line: rgba(255, 255, 255, 0.14);
@@ -269,4 +274,44 @@ body.case-study {
         background-color: var(--cs-bg);
         box-shadow: 0 10px 27px rgba(0, 0, 0, 0.5);
     }
+}
+
+/* Video case study */
+.cs-hero--solo { padding-bottom: 56px; }
+.cs-hero--solo .cs-lede { max-width: 38em; }
+.cs-video { padding-bottom: 96px; }
+.cs-video__frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+}
+.cs-video__frame video { display: block; width: 100%; height: 100%; background: #000; }
+.cs-video__note { margin-top: 14px; color: var(--cs-muted); font-size: 0.9rem; }
+
+.reel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.cs-pitch { list-style: none; margin-top: 8px; }
+.cs-pitch li {
+    font-size: clamp(2rem, 5.2vw, 4.4rem);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--cs-line);
+}
+.cs-pitch li:first-child { border-top: 1px solid var(--cs-line); }
+.cs-pitch li span { color: var(--accent); }
+
+@media (max-width: 900px) {
+    .reel-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+}
+@media (max-width: 600px) {
+    .reel-grid { grid-template-columns: 1fr; }
+    .cs-video { padding-bottom: 64px; }
 }
