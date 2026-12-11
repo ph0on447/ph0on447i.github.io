@@ -7,11 +7,12 @@
     <title>Power Hour 360 Gym Ad Campaign | Ian Corrigan</title>
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/case-study.css">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
 </head>
-<body class="case-study">
+<body class="case-study theme-power-hour">
     <nav class="navbar">
         <div class="container">
             <a class="nav-brand" href="../index.html" style="text-decoration:none">portfolio.</a>
@@ -141,13 +142,12 @@
             </div>
             <div class="cs-split cs-split--flip reveal" style="margin-top:96px">
                 <div class="cs-split__media">
+                    <p class="email-hint">Scroll inside the frame to read the whole email</p>
                     <div class="email-frame">
-                        <div class="email-frame__bar"><i></i><i></i><i></i><span>Power Hour 360 HTML email</span></div>
                         <div class="email-frame__scroll" tabindex="0" aria-label="Full-length HTML email, scrollable">
                             <img src="../assets/images/Galleries/PH360/15-Eblast.jpg" width="1667" height="7292" alt="Full-length Power Hour 360 HTML email introducing the gym with Get Fit, Get Strong and Get Lean sections." loading="lazy">
                         </div>
                     </div>
-                    <p class="email-hint">Scroll inside the frame to read the whole email</p>
                 </div>
                 <div class="cs-split__copy">
                     <h3>HTML email</h3>
@@ -162,12 +162,19 @@
         </div>
     </section>
 
-    <section class="cs-next">
-        <div class="container">
-            <h2>Like what you see?</h2>
-            <p>More projects are on the main page, or let&rsquo;s talk about yours.</p>
-            <a class="btn" href="../index.html#projects">More projects</a>
-            <a class="btn btn--ghost" href="mailto:iancorrigan@proton.me">Get in touch</a>
+    <section class="cta">
+        <div class="container cta__grid">
+            <div class="cta__copy">
+                <h2>Like what you see?</h2>
+                <p>More projects are on the main page, or let&rsquo;s talk about yours.</p>
+                <div class="cta__actions">
+                    <a class="btn btn-primary" href="../index.html#projects">More projects</a>
+                    <a class="btn btn-outline" href="mailto:iancorrigan@proton.me">Get in touch</a>
+                </div>
+            </div>
+            <div class="cta__art" aria-hidden="true">
+                <lottie-player src="../assets/images/Character-Dance.json" background="transparent" speed="1" loop autoplay></lottie-player>
+            </div>
         </div>
     </section>
 

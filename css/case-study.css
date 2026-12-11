@@ -1,5 +1,14 @@
 /* Case study pages (projects/*.html). Loaded after styles.css.
-   Per-project theme: set --accent / --accent-ink on <body>. */
+   Per-project theme: add a theme class to <body> (e.g. theme-power-hour)
+   and define it below. It colors the nav, page, ending CTA and footer. */
+
+.theme-power-hour {
+    --accent: #ffe500;
+    --accent-ink: #0a0a0a;
+    --cs-bg: #0a0a0a;
+    --cs-bg-2: #141414;
+    --footer-bg: #000;
+}
 
 body.case-study {
     --accent: #ffe500;
@@ -182,20 +191,6 @@ body.case-study {
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
     border: 1px solid var(--cs-line);
 }
-.email-frame__bar {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 10px 14px;
-    background: #262626;
-    font-size: 0.8rem;
-    color: var(--cs-muted);
-}
-.email-frame__bar i {
-    width: 10px; height: 10px; border-radius: 50%;
-    background: #555; display: block;
-}
-.email-frame__bar span { margin-left: 8px; }
 .email-frame__scroll {
     height: min(78vh, 760px);
     overflow-y: auto;
@@ -205,19 +200,10 @@ body.case-study {
 .email-frame__scroll img { display: block; width: 100%; height: auto; }
 .email-hint {
     text-align: center;
-    margin-top: 14px;
+    margin-bottom: 14px;
     color: var(--cs-muted);
     font-size: 0.9rem;
 }
-
-/* Footer strip */
-.cs-next { padding: 96px 0; text-align: center; border-top: 1px solid var(--cs-line); }
-.cs-next h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 12px; }
-.cs-next p { color: var(--cs-muted); margin-bottom: 32px; }
-.cs-next .btn { background: var(--accent); color: var(--accent-ink); margin: 0 6px 12px; }
-.cs-next .btn:hover { background: #fff; }
-.cs-next .btn--ghost { background: transparent; color: var(--cs-text); box-shadow: inset 0 0 0 2px var(--cs-line); }
-.cs-next .btn--ghost:hover { background: transparent; box-shadow: inset 0 0 0 2px var(--accent); color: var(--accent); }
 
 /* Reveal on scroll (only when JS is running) */
 .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
@@ -241,4 +227,46 @@ body.case-study {
     .social-grid .cs-figure:nth-child(n) { grid-column: span 1; }
     .social-grid .cs-figure:nth-child(1) { grid-column: 1 / -1; }
     .tv-grid { grid-template-columns: 1fr; gap: 12px; }
+}
+
+/* Project theme: nav, ending CTA and footer follow the project colors. */
+.case-study .navbar {
+    background: var(--cs-bg);
+    box-shadow: 0 1px 0 var(--cs-line);
+}
+.case-study .nav-brand { color: var(--accent); }
+.case-study .nav-link { color: var(--cs-text); }
+.case-study .nav-link:hover,
+.case-study .nav-link.active { color: var(--accent); }
+.case-study .nav-link.active::after { background-color: var(--accent); }
+.case-study .hamburger span { background-color: var(--cs-text); }
+
+.case-study .cta {
+    background: var(--cs-bg-2);
+    border-top: 1px solid var(--cs-line);
+}
+.case-study .cta h2 { color: var(--accent); }
+.case-study .cta__copy > p { color: var(--cs-muted); }
+.case-study .cta .btn-primary { background: var(--accent); color: var(--accent-ink); }
+.case-study .cta .btn-primary:hover { background: #fff; color: var(--accent-ink); }
+.case-study .cta .btn-outline {
+    color: var(--cs-text);
+    box-shadow: inset 0 0 0 2px var(--cs-line);
+}
+.case-study .cta .btn-outline:hover {
+    color: var(--accent);
+    box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.case-study .footer {
+    background: var(--footer-bg, #000);
+    color: var(--cs-muted);
+    border-top: 1px solid var(--cs-line);
+}
+
+@media (max-width: 768px) {
+    .case-study .nav-menu {
+        background-color: var(--cs-bg);
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.5);
+    }
 }
