@@ -2,6 +2,14 @@
    Per-project theme: add a theme class to <body> (e.g. theme-power-hour)
    and define it below. It colors the nav, page, ending CTA and footer. */
 
+.theme-sbli {
+    --accent: #8fa9f5;
+    --accent-ink: #0a1230;
+    --cs-bg: #0a1022;
+    --cs-bg-2: #101a38;
+    --footer-bg: #060a17;
+}
+
 .theme-fifa {
     --accent: #1fe58b;
     --accent-ink: #022018;
@@ -383,3 +391,13 @@ body.case-study {
 @media (max-width: 900px) {
     .beats-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
 }
+
+/* Wide (16:9) video frame, no mock interface: reuses the data-reel play/pause logic. */
+.reel-wrap--wide { max-width: none; margin: 0 0 56px; }
+.reel-wrap--wide:last-of-type { margin-bottom: 0; }
+.reel--wide { aspect-ratio: 16 / 9; border-radius: 6px; }
+.reel-label { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; margin-bottom: 14px; }
+.reel-label strong { font-size: 1.2rem; }
+.reel-label span { color: var(--cs-muted); }
+.build-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+@media (max-width: 600px) { .build-grid { grid-template-columns: 1fr; gap: 12px; } }
