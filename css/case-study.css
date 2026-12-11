@@ -441,8 +441,8 @@ body.case-study {
 .slide-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 24px; }
 .slide-grid .cs-figure img { box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); border-radius: 4px; }
 .cs-actions { margin-top: 48px; }
-.cs-actions .btn-outline { color: var(--cs-text); border-color: var(--cs-line); }
-.cs-actions .btn-outline:hover { color: var(--accent); border-color: var(--accent); background: transparent; }
+.cs-actions .btn-outline { color: var(--cs-text); box-shadow: inset 0 0 0 2px var(--cs-line); }
+.cs-actions .btn-outline:hover { color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
 @media (max-width: 900px) {
     .reel-pair { grid-template-columns: 1fr; gap: 56px; }
     .reel-wrap--45 { margin: 0 auto; }
@@ -452,3 +452,7 @@ body.case-study {
     .trio-grid { grid-template-columns: 1fr; }
     .slide-grid { grid-template-columns: 1fr; gap: 20px; }
 }
+
+/* Branded material: portrait hero and page grids */
+.theme-pierce-cote .cs-hero__art .cs-hero__img-b { width: 40%; }
+.trio-grid .cs-figure img, .pair-grid .cs-figure img { box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); }
