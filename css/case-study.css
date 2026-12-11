@@ -456,3 +456,17 @@ body.case-study {
 /* Branded material: portrait hero and page grids */
 .theme-pierce-cote .cs-hero__art .cs-hero__img-b { width: 40%; }
 .trio-grid .cs-figure img, .pair-grid .cs-figure img { box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); }
+
+/* Healthcare publications */
+.theme-healthcare {
+    --accent: #4fc9b4;
+    --accent-ink: #04161a;
+    --cs-bg: #061418;
+    --cs-bg-2: #0b2227;
+    --footer-bg: #030c0f;
+}
+.pub-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.pub-grid .cs-figure--full { grid-column: 1 / -1; }
+.pub-grid .cs-figure img { box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45); border-radius: 4px; }
+.cs-subhead { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cs-muted); margin: 0 0 6px; }
+@media (max-width: 600px) { .pub-grid { grid-template-columns: 1fr; gap: 12px; } }
