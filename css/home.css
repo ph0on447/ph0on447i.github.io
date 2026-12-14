@@ -24,7 +24,10 @@ body.home {
 }
 
 /* Hero: flat brand blue, the header animation does the talking */
-.home .hero { background-color: var(--primary-color); }
+.home .hero { 
+    background-color: var(--primary-color);
+    height: 94vh;
+}
 
 /* Intro: scroll-scrubbed text reveal (words fade up as they pass the reveal line; js/home.js) */
 .intro { padding: 22vh 0 26vh; background: var(--home-bg-2); border-bottom: 1px solid var(--home-line); }
