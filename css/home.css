@@ -41,7 +41,7 @@ body.home {
 .home .projects { background: transparent; padding: 56px 20px 96px; }
 .home .projects h2 {
     text-align: left;
-    color: var(--home-text);
+    color: var(--home-accent);
     font-size: 0.85rem;
     letter-spacing: 0.14em;
     text-transform: uppercase;
@@ -133,7 +133,7 @@ body.home {
 .skills.skills--home { background: var(--home-bg-2); padding: 88px 20px; border-top: 1px solid var(--home-line); }
 .skills--home h2 {
     text-align: left;
-    color: var(--home-text);
+    color: var(--home-accent);
     font-size: 0.85rem;
     letter-spacing: 0.14em;
     text-transform: uppercase;
