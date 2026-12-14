@@ -26,30 +26,37 @@ body.home {
 /* Hero: flat brand blue, the header animation does the talking */
 .home .hero { background-color: var(--primary-color); }
 
-/* Intro line under the hero */
-.intro { padding: 72px 0 24px; }
+/* Intro: scroll-scrubbed text reveal (words fade up as they pass the reveal line; js/home.js) */
+.intro { padding: 22vh 0 26vh; background: var(--home-bg-2); border-bottom: 1px solid var(--home-line); }
 .intro p {
-    max-width: 30em;
-    font-size: clamp(1.6rem, 3.4vw, 2.6rem);
-    line-height: 1.2;
-    font-weight: 600;
-    letter-spacing: -0.01em;
+    font-size: clamp(3.1rem, 10.5vw, 9.5rem);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -0.02em;
 }
-.intro p span { color: var(--home-accent); }
+.intro p .accent { color: var(--home-accent); }
+.js .scrub .w { opacity: var(--o, 0); display: inline-block; will-change: opacity, transform; }
+@media (prefers-reduced-motion: reduce) {
+    .js .scrub .w { opacity: 1; transform: none; }
+}
+
+/* Section titles: Selected Work / What I Do / Get In Touch share one style */
+.home .projects h2, .home .skills--home h2, .home .cta .cta__copy h2 {
+    text-align: left;
+    color: var(--home-accent);
+    font-size: clamp(2.75rem, 6vw, 4rem);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: normal;
+    text-transform: none;
+    margin-bottom: 1.25rem;
+    padding: 0;
+    border: 0;
+}
+.home .projects h2 { margin-bottom: 2.5rem; }
 
 /* Projects */
 .home .projects { background: transparent; padding: 56px 20px 96px; }
-.home .projects h2 {
-    text-align: left;
-    color: var(--home-accent);
-    font-size: 0.85rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    font-weight: 700;
-    margin-bottom: 28px;
-    padding-bottom: 16px;
-    border-bottom: 1px solid var(--home-line);
-}
 .work-grid {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -131,15 +138,6 @@ body.home {
 
 /* What I do */
 .skills.skills--home { background: var(--home-bg-2); padding: 88px 20px; border-top: 1px solid var(--home-line); }
-.skills--home h2 {
-    text-align: left;
-    color: var(--home-accent);
-    font-size: 0.85rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    font-weight: 700;
-    margin-bottom: 28px;
-}
 .skills--home .do-line {
     max-width: 30em;
     font-size: clamp(1.5rem, 3vw, 2.3rem);
@@ -183,7 +181,7 @@ body.home {
 }
 @media (max-width: 600px) {
     .work-grid { grid-template-columns: 1fr; }
-    .intro { padding-top: 48px; }
+    .intro { padding: 16vh 0 20vh; }
 }
 
 /* CTA contact list: stacked, tight heading-to-link spacing */
