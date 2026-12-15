@@ -12,7 +12,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
-    <script type="module" src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.12.2/dist/index.js"></script>
 </head>
 
 <body class="home">
@@ -38,12 +37,7 @@
     <section id="home" class="hero">
         <div class="container">
             <div class="hero-content">
-                <dotlottie-wc
-                    src="assets/images/Header-v1.lottie"
-                    loop
-                    autoplay
-                    class="hero-lottie"
-                ></dotlottie-wc>
+                <div class="hero-lottie" data-lottie="assets/images/Header-v1.lottie" data-lottie-fallback="assets/images/Header-v1.json" aria-hidden="true"></div>
             </div>
         </div>
     </section>
@@ -203,7 +197,7 @@
                 </div>
             </div>
             <div class="cta__art" aria-hidden="true">
-                <dotlottie-wc src="assets/images/Character-Blog.lottie" autoplay loop></dotlottie-wc>
+                <div data-lottie="assets/images/Character-Blog.lottie" aria-hidden="true"></div>
             </div>
         </div>
     </section>
@@ -216,5 +210,6 @@
     </footer>
 
     <script src="js/home.js"></script>
+    <script src="js/lottie.js"></script>
 </body>
 </html>

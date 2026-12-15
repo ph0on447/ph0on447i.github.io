@@ -533,13 +533,15 @@ body.home .hero .container {
     box-shadow: inset 0 0 0 2px var(--secondary-color);
     transform: translateY(-2px);
 }
-.cta__art dotlottie-wc {
+.cta__art [data-lottie] {
     display: block;
     aspect-ratio: 650 / 700;
     width: 100%;
     max-width: 380px;
     margin: 0 auto;
 }
+
+[data-lottie] svg { display: block; width: 100%; height: 100%; }
 
 /* Footer */
 .footer {
@@ -797,7 +799,7 @@ body.lightbox-open {
         gap: 24px;
     }
 
-    .cta__art dotlottie-wc {
+    .cta__art [data-lottie] {
         max-width: 260px;
     }
 }
