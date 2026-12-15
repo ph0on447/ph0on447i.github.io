@@ -283,7 +283,7 @@ body.case-study {
     border-top: 1px solid var(--cs-line);
 }
 .case-study .cta h2 { color: var(--accent); }
-.case-study .cta__copy > p { color: var(--cs-muted); }
+.case-study .cta__copy > p { color: #fff; }
 .case-study .cta .btn-primary { background: var(--accent); color: var(--accent-ink); }
 .case-study .cta .btn-primary:hover { background: #fff; color: var(--accent-ink); }
 .case-study .cta .btn-outline {

@@ -187,7 +187,8 @@ body.home {
 /* Ending CTA matches the project pages */
 .home .cta { background: var(--home-bg); border-top: 1px solid var(--home-line); }
 .home .cta h2 { color: var(--home-accent); }
-.home .cta__copy > p, .home .contact-item p { color: var(--home-muted); }
+.home .cta__copy > p { color: #fff; }
+.home .contact-item p { color: var(--home-muted); }
 .home .contact-item h3 { color: var(--home-text); }
 .home .contact-item a { color: var(--home-accent); }
 .home .cta .btn-primary { background: var(--primary-color); color: #fff; }

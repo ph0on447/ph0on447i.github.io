@@ -511,8 +511,10 @@ body.home .hero .container {
     margin-bottom: 1.25rem;
 }
 .cta__copy > p {
-    font-size: clamp(1.25rem, 2.2vw, 1.5rem);
-    line-height: 1.45;
+    font-size: clamp(1.5rem, 3vw, 2.3rem);
+    line-height: 1.25;
+    font-weight: 600;
+    letter-spacing: -0.01em;
     color: var(--text-medium);
     margin-bottom: 2rem;
     max-width: 32em;
