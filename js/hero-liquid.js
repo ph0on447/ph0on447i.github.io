@@ -197,8 +197,9 @@
         if (!ptr.has) { ptr.px = ptr.x; ptr.py = ptr.y; ptr.vx = ptr.vy = 0; ptr.has = true; }
     }
     if (!reduce.matches) {
-        hero.addEventListener('pointermove', toWorld);
-        hero.addEventListener('pointerleave', function () { ptr.has = false; ptr.vx = ptr.vy = 0; });
+        // listen on the whole page so the skull keeps tracking over the fixed nav (and anywhere else in the window)
+        document.addEventListener('pointermove', toWorld, { passive: true });
+        document.documentElement.addEventListener('pointerleave', function () { ptr.has = false; ptr.vx = ptr.vy = 0; });
     }
 
     // ---- loop: runs only while the hero is on screen and the tab is visible ----
